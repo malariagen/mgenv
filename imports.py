@@ -30,6 +30,6 @@ import zarr
 import xlwt
 import hmmlearn
 import petl
-import petlx
+#import petlx
 import openpyxl
 import scikits.bootstrap
