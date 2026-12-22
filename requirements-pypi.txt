@@ -2,7 +2,7 @@
 cached_property
 lxml_html_clean
 malariagen_data >=15.9.0
-petlx
+#petlx
 pyfaidx
 python-gist
 scikit-allel
