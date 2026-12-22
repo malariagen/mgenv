@@ -29,7 +29,7 @@ gcsfs
 gdal
 geopandas
 geoviews
-#gh
+gh
 google-cloud-sdk
 google-crc32c
 graphviz
